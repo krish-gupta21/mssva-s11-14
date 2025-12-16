@@ -1,0 +1,5 @@
+[warn] record 28256 failed validation
+[warn] record 28257 failed validation
+[warn] record 28258 failed validation
+...
+[STATS] records_processed=28265 invalid_records=0

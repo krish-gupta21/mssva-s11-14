@@ -1,0 +1,11 @@
+Source: src/main.c
+
+char *out = process_record(&records[i], cfg.flags);
+
+if (i % 2 == 0)
+    free(out);
+
+Observation:
+- process_record allocates memory
+- Caller frees memory conditionally
+- No ownership contract is defined

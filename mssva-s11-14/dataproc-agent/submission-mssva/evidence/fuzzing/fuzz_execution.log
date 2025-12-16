@@ -1,0 +1,7 @@
+$ ./dataproc-agent fuzz.bin
+[SEC]record_count:28180
+[STATS] records_processed=1 invalid_records=0
+
+$ ./dataproc-agent extreme.bin
+[SEC]record_count:65535
+[STATS] records_processed=0 invalid_records=0

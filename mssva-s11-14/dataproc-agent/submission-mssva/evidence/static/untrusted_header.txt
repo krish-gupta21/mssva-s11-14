@@ -1,0 +1,8 @@
+Source: src/main.c
+
+header_t hdr = parse_header(fp);
+record_t *records = parse_records(fp, hdr.record_count);
+
+Observation:
+- record_count is input-controlled
+- No bounds or file-size validation

@@ -1,0 +1,4 @@
+./dataproc-agent src/main.c
+
+[SEC]record_count:28265
+[STATS] records_processed=1 invalid_records=0

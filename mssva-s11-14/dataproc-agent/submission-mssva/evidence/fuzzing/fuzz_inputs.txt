@@ -1,0 +1,2 @@
+fuzz.bin    - random bytes from /dev/urandom
+extreme.bin - boundary header (0xFFFFFFFF)

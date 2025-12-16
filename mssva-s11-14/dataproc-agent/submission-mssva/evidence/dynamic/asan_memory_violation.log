@@ -1,0 +1,7 @@
+ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 14132 byte(s) in 14132 allocation(s)
+    #1 in process_record src/memory.c:9
+    #2 in main src/main.c:42
+
+SUMMARY: AddressSanitizer: 14132 byte(s) leaked in 14132 allocation(s)
